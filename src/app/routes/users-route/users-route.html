@@ -1,0 +1,19 @@
+<div class="page">
+  <h1>Users List</h1>
+
+  <div class="users-grid">
+    @for (user of users; track user.id) {
+      <div class="card">
+        <h2>
+          {{ user.name }}
+        </h2>
+
+        <p>
+          {{ user.email }}
+        </p>
+
+        <button (click)="viewUser(user.id)">View Details</button>
+      </div>
+    }
+  </div>
+</div>

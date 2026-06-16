@@ -1,0 +1,29 @@
+<div class="container">
+
+  <div class="parent-card">
+
+    <h2>Parent Component</h2>
+
+    <div class="info-box">
+      Sending to Child:
+      <strong>{{ parentData }}</strong>
+    </div>
+@if (childResponse) {
+    <div
+      class="response-box"
+     
+    >
+      Response from Child:
+      <strong>{{ childResponse }}</strong>
+    </div>
+}
+
+  </div>
+
+  <app-child
+    [userName]="parentData"
+    (messageSent)="handleChildMessage($event)"
+  >
+  </app-child>
+
+</div>

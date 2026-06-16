@@ -1,0 +1,48 @@
+.container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(350px, 1fr)
+  );
+
+  gap: 30px;
+}
+
+.parent-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 25px rgba(15, 82, 186, 0.1);
+}
+
+.parent-card h2 {
+  color: #0f52ba;
+  margin-bottom: 20px;
+}
+
+.info-box,
+.response-box {
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.info-box {
+  background: #e8f1ff;
+  border-left: 4px solid #0f52ba;
+}
+
+.response-box {
+  background: #e7f8ec;
+  border-left: 4px solid #2e7d32;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

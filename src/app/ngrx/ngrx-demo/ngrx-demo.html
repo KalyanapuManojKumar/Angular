@@ -1,0 +1,33 @@
+<div class="page">
+  <div class="header">
+    <h1>NgRx User Management</h1>
+
+    <button (click)="loadUsers()">Load Users</button>
+  </div>
+
+  @if (loading$ | async) {
+    <div class="loading">Loading Users...</div>
+  }
+
+  @if (error$ | async; as error) {
+    <div class="error">
+      {{ error }}
+    </div>
+  }
+
+  @if (users$ | async; as users) {
+    <div class="grid">
+      @for (user of users; track user.id) {
+        <div class="card">
+          <h3>
+            {{ user.name }}
+          </h3>
+
+          <p>
+            {{ user.email }}
+          </p>
+        </div>
+      }
+    </div>
+  }
+</div>

@@ -1,0 +1,55 @@
+.details-card {
+  max-width: 700px;
+
+  margin: 50px auto;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(15, 82, 186, 0.12);
+}
+
+.details-card h1 {
+  color: #0f52ba;
+
+  margin-bottom: 20px;
+}
+
+.info p {
+  padding: 12px;
+
+  border-bottom: 1px solid #e2e8f0;
+}
+
+strong {
+  color: #0f52ba;
+}
+
+.back-btn {
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-weight: 600;
+
+  margin-bottom: 20px;
+
+  background: linear-gradient(135deg, #0f52ba, #2196f3);
+
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(15, 82, 186, 0.25);
+}

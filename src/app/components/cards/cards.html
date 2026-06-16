@@ -1,0 +1,24 @@
+<section class="topics-section">
+  <div class="section-header">
+    <h2>Angular Learning Topics</h2>
+    <p>Explore the core concepts of Angular development and build scalable applications.</p>
+  </div>
+
+  <div class="card-grid">
+    @for (topic of topics; track $index) {
+      <div class="topic-card">
+        <div class="card-top-border"></div>
+
+        <div class="card-content" [routerLink]="topic.route">
+          <h3>{{ topic.title }}</h3>
+
+          <p>
+            {{ topic.description }}
+          </p>
+
+          <button class="learn-btn">Learn More</button>
+        </div>
+      </div>
+    }
+  </div>
+</section>

@@ -1,0 +1,39 @@
+.form-card {
+  max-width: 500px;
+
+  margin: 60px auto;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  background: white;
+
+  box-shadow: 0 10px 30px rgba(15, 82, 186, 0.12);
+}
+
+input {
+  width: 100%;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: 1px solid #ddd;
+}
+
+button {
+  margin-top: 20px;
+
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #0f52ba, #2196f3);
+
+  color: white;
+}

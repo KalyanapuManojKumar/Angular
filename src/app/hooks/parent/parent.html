@@ -1,0 +1,28 @@
+<div class="container">
+
+  <div class="action-panel">
+
+    <h2>Angular Lifecycle Hooks Demo</h2>
+
+    <button
+      class="btn"
+      (click)="updateUser()">
+      Update Input
+    </button>
+
+    <button
+      class="btn danger"
+      (click)="toggleComponent()">
+      Destroy / Create Component
+    </button>
+
+  </div>
+@if (showLifecycleComponent) {
+ <app-lifecycle-hooks
+    
+    [userName]="username">
+  </app-lifecycle-hooks>
+}
+ 
+
+</div>

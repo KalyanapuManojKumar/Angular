@@ -1,0 +1,45 @@
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.action-panel {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(15, 82, 186, 0.12);
+}
+
+.action-panel h2 {
+  color: #0f52ba;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: linear-gradient(
+    135deg,
+    #0f52ba,
+    #2196f3
+  );
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin-right: 12px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.danger {
+  background: linear-gradient(
+    135deg,
+    #dc2626,
+    #ef4444
+  );
+}

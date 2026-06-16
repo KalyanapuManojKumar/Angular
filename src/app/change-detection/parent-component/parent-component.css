@@ -1,0 +1,65 @@
+.page {
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 40px;
+}
+
+.page h1 {
+  text-align: center;
+
+  color: #0f52ba;
+
+  margin-bottom: 30px;
+}
+
+.actions {
+  display: flex;
+
+  gap: 15px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 30px;
+}
+
+button {
+  border: none;
+
+  padding: 12px 24px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #0f52ba, #2196f3);
+}
+
+.cards {
+  display: grid;
+
+  gap: 20px;
+
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.child-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(15, 82, 186, 0.12);
+}
+
+.child-card h3 {
+  color: #0f52ba;
+}

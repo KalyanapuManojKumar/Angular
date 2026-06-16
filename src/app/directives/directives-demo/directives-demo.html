@@ -1,0 +1,39 @@
+<div class="section">
+  <button class="btn" (click)="toggleUsers()">Toggle Users</button>
+
+  @if (showUsers) {
+    <div class="users-grid">
+      @for (user of users; track user.name) {
+        <app-user-card [name]="user.name" [role]="user.role"> </app-user-card>
+      }
+    </div>
+  } @else {
+    <div class="empty-state">No Users Available</div>
+  }
+</div>
+
+<div class="attribute-section">
+  <button class="btn" (click)="toggleActive()">Toggle Status</button>
+
+  <div
+    class="status-card"
+    [ngClass]="{
+      'active-card': isActive,
+      'inactive-card': !isActive,
+    }"
+  >
+    Status:
+    {{ isActive ? 'Active' : 'Inactive' }}
+  </div>
+</div>
+
+<div
+  class="style-demo"
+  [ngStyle]="{
+    'background-color': isActive ? '#e8f5e9' : '#ffebee',
+  }"
+>
+  ngStyle Example
+</div>
+
+<div class="highlight-card" appHeighlight>Hover Me</div>

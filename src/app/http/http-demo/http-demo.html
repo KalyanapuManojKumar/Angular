@@ -1,0 +1,47 @@
+<div class="container">
+  <div class="header">
+    <h1>Angular HTTP Client</h1>
+
+    <p>GET • POST • PUT • PATCH • DELETE</p>
+  </div>
+
+  <div class="action-buttons">
+    <button class="btn" (click)="createUser()">POST</button>
+
+    <button class="btn" (click)="updateUser()">PUT</button>
+
+    <button class="btn" (click)="patchUser()">PATCH</button>
+
+    <button class="btn danger" (click)="deleteUser()">DELETE</button>
+  </div>
+
+  @if (errorMessage) {
+    <div class="error-card">
+      {{ errorMessage }}
+    </div>
+  }
+
+  @if (users$ | async; as users) {
+    <div class="users-grid">
+      @for (user of users; track user.id) {
+        <div class="user-card">
+          <div class="avatar">
+            {{ user.name[0] }}
+          </div>
+
+          <h3>
+            {{ user.name }}
+          </h3>
+
+          <p>
+            {{ user.email }}
+          </p>
+
+          <span>
+            {{ user.phone }}
+          </span>
+        </div>
+      }
+    </div>
+  }
+</div>

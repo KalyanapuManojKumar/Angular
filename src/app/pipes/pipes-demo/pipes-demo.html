@@ -1,0 +1,97 @@
+<div class="container">
+  <div class="header">
+    <h1>Angular Pipes Demo</h1>
+    <p>Built-in Pipes Examples</p>
+  </div>
+
+  <div class="cards">
+    <!-- Uppercase -->
+    <div class="card">
+      <h3>Uppercase Pipe</h3>
+
+      <p>{{ fullName | uppercase }}</p>
+
+      <code> {{ '{{ fullName | uppercase }}' }} </code>
+    </div>
+
+    <!-- Lowercase -->
+    <div class="card">
+      <h3>Lowercase Pipe</h3>
+
+      <p>{{ fullName | lowercase }}</p>
+
+      <code> {{ '{{ fullName | lowercase }}' }} </code>
+    </div>
+
+    <!-- Titlecase -->
+    <div class="card">
+      <h3>Titlecase Pipe</h3>
+
+      <p>{{ fullName | titlecase }}</p>
+
+      <code> {{ '{{ fullName | titlecase }}' }} </code>
+    </div>
+
+    <!-- Date -->
+    <div class="card">
+      <h3>Date Pipe</h3>
+
+      <p>{{ today | date: 'dd/MM/yyyy' }}</p>
+
+      <code> {{ "{{ today | date:'dd/MM/yyyy' }}" }} </code>
+    </div>
+
+    <!-- Currency -->
+    <div class="card">
+      <h3>Currency Pipe</h3>
+
+      <p>{{ salary | currency: 'INR' }}</p>
+
+      <code> {{ "{{ salary | currency:'INR' }}" }} </code>
+    </div>
+
+    <!-- Percent -->
+    <div class="card">
+      <h3>Percent Pipe</h3>
+
+      <p>{{ percentage | percent }}</p>
+
+      <code> {{ '{{ percentage | percent }}' }} </code>
+    </div>
+
+    <!-- Number -->
+    <div class="card">
+      <h3>Number Pipe</h3>
+
+      <p>{{ amount | number: '1.2-2' }}</p>
+
+      <code> {{ "{{ amount | number:'1.2-2' }}" }} </code>
+    </div>
+
+    <!-- Slice -->
+    <div class="card">
+      <h3>Slice Pipe</h3>
+
+      <p>{{ technologies | slice: 0 : 3 }}</p>
+
+      <code> {{ '{{ technologies | slice:0:3 }}' }} </code>
+    </div>
+
+    <!-- JSON -->
+    <div class="card full-width">
+      <h3>JSON Pipe</h3>
+
+      <pre
+        >{{ angularVersion | json }}
+      </pre>
+
+      <code> {{ '{{ angularVersion | json }}' }} </code>
+    </div>
+    <p>
+      {{
+        'Angular is a powerful front-end framework for building scalable applications'
+          | truncate: 30
+      }}
+    </p>
+  </div>
+</div>

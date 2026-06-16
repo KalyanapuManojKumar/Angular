@@ -1,0 +1,63 @@
+<div class="container">
+  <h1>Angular RxJS Demo</h1>
+
+  <div class="cards">
+    <!-- Observable -->
+
+    <div class="card">
+      <h2>Observable</h2>
+
+      <p>Emits predefined values</p>
+
+      <button class="btn" (click)="createObservable()">Run Observable</button>
+
+      <div class="output">
+        @for (msg of observableMessages; track $index) {
+          <div class="chip">
+            {{ msg }}
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Subject -->
+
+    <div class="card">
+      <h2>Subject</h2>
+
+      <p>Send data manually</p>
+
+      <input #subjectInput type="text" placeholder="Enter Subject Message" />
+
+      <button class="btn" (click)="sendSubjectMessage(subjectInput.value)">Send Message</button>
+
+      <div class="output">
+        @for (msg of messages$ | async; track $index) {
+          <div class="chip">
+            {{ msg }}
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Behavior Subject -->
+
+    <div class="card">
+      <h2>BehaviorSubject</h2>
+
+      <p>Stores Latest Value</p>
+
+      <input #behaviorInput type="text" placeholder="Enter User Name" />
+
+      <button class="btn" (click)="updateUser(behaviorInput.value)">Update User</button>
+
+      <div class="user-box">
+        Current User
+
+        <span>
+          {{ user$ | async }}
+        </span>
+      </div>
+    </div>
+  </div>
+</div>

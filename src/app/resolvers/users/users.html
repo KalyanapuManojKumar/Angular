@@ -1,0 +1,15 @@
+<div class="users-container">
+  <h1>User Directory</h1>
+
+  <div class="users-grid">
+    @for (user of users; track user.id) {
+      <div class="user-card">
+        <h2>
+          {{ user.name }}
+        </h2>
+
+        <button (click)="viewUser(user.id)">View Details</button>
+      </div>
+    }
+  </div>
+</div>

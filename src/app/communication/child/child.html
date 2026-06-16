@@ -1,0 +1,18 @@
+<div class="child-card">
+  <h3>Child Component</h3>
+
+  <p>
+    Data received from Parent:
+  </p>
+
+  <div class="info-box">
+    {{ userName }}
+  </div>
+
+  <button
+    class="action-btn"
+    (click)="sendMessage()"
+  >
+    Send Data To Parent
+  </button>
+</div>

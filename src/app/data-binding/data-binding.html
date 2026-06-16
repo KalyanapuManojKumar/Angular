@@ -1,0 +1,84 @@
+<div class="container">
+
+  <h1>{{ appName }}</h1>
+
+  <div class="card-grid">
+
+    <!-- Interpolation -->
+    <div class="card">
+      <h2>Interpolation</h2>
+
+      <p>
+        Welcome,
+        <strong>{{ userName }}</strong>
+      </p>
+
+      <code>
+        {{ '{{ userName }}' }}
+      </code>
+    </div>
+
+    <!-- Property Binding -->
+    <div class="card">
+      <h2>Property Binding</h2>
+
+      <img
+        [src]="imageUrl"
+        alt="Angular Logo"
+        width="120"
+      />
+
+      <button
+        [disabled]="isButtonDisabled"
+        class="btn">
+        Property Binding Button
+      </button>
+
+      <code>
+        [src]="imageUrl"
+      </code>
+    </div>
+
+    <!-- Event Binding -->
+    <div class="card">
+      <h2>Event Binding</h2>
+
+      <p>
+        Click Count:
+        <strong>{{ clickCount }}</strong>
+      </p>
+
+      <button
+        class="btn"
+        (click)="incrementCounter()">
+        Click Me
+      </button>
+
+      <code>
+        (click)="incrementCounter()"
+      </code>
+    </div>
+
+    <!-- Two-Way Binding -->
+    <div class="card">
+      <h2>Two-Way Binding</h2>
+
+      <input
+        type="text"
+        [(ngModel)]="userName"
+        placeholder="Enter your name"
+      />
+
+      <p>
+        Live Preview:
+        <strong>{{ userName }}</strong>
+      </p>
+
+      <code>
+        [(ngModel)]="userName"
+      </code>
+    </div>
+
+  </div>
+
+</div>

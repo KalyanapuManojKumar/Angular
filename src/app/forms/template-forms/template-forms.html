@@ -1,0 +1,95 @@
+<div class="form-container">
+  <div class="form-card">
+    <h2>Template Driven Form</h2>
+
+    <form #userForm="ngForm" (ngSubmit)="submitForm()">
+      <!-- Name -->
+
+      <div class="form-group">
+        <label>Name</label>
+
+        <input
+          type="text"
+          name="name"
+          required
+          minlength="3"
+          [(ngModel)]="user.name"
+          #name="ngModel"
+        />
+
+        @if (name.touched && name.errors?.['required']) {
+          <small>Name is required</small>
+        }
+
+        @if (name.touched && name.errors?.['minlength']) {
+          <small>Name must be at least 3 characters</small>
+        }
+      </div>
+
+      <!-- Email -->
+
+      <div class="form-group">
+        <label>Email</label>
+
+        <input type="email" name="email" required email [(ngModel)]="user.email" #email="ngModel" />
+
+        @if (email.touched && email.errors?.['required']) {
+          <small>Email is required</small>
+        }
+
+        @if (email.touched && email.errors?.['email']) {
+          <small>Invalid email format</small>
+        }
+      </div>
+
+      <!-- Password -->
+
+      <div class="form-group">
+        <label>Password</label>
+
+        <input
+          type="password"
+          name="password"
+          required
+          minlength="6"
+          [(ngModel)]="user.password"
+          #password="ngModel"
+        />
+
+        @if (password.touched && password.errors?.['required']) {
+          <small>Password is required</small>
+        }
+
+        @if (password.touched && password.errors?.['minlength']) {
+          <small>Password must be at least 6 characters</small>
+        }
+      </div>
+
+      <!-- Confirm Password -->
+
+      <div class="form-group">
+        <label>Confirm Password</label>
+
+        <input
+          type="password"
+          name="confirmPassword"
+          required
+          [(ngModel)]="user.confirmPassword"
+          #confirmPassword="ngModel"
+        />
+
+        @if (confirmPassword.touched && confirmPassword.errors?.['required']) {
+          <small>Confirm Password is required</small>
+        }
+
+        @if (confirmPassword.touched && user.password !== user.confirmPassword) {
+          <small>Passwords do not match</small>
+        }
+      </div>
+
+      <button type="submit" [disabled]="userForm.invalid || user.password !== user.confirmPassword">
+        Submit
+      </button>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,50 @@
+<div class="form-container">
+  <div class="form-card">
+    <h2>Reactive Form</h2>
+
+    <form [formGroup]="userForm" (ngSubmit)="submitForm()">
+      <div class="form-group">
+        <label> Name </label>
+
+        <input type="text" formControlName="name" />
+
+        @if (controls['name'].touched && controls['name'].errors?.['required']) {
+          <small> Name Required </small>
+        }
+
+        @if (controls['name'].errors?.['invalidUsername']) {
+          <small> Admin not allowed </small>
+        }
+      </div>
+
+      <div class="form-group">
+        <label> Email </label>
+
+        <input type="email" formControlName="email" />
+
+        @if (controls['email'].pending) {
+          <small> Checking Email... </small>
+        }
+
+        @if (controls['email'].touched && controls['email'].errors?.['required']) {
+          <small> Email Required </small>
+        }
+
+        @if (controls['email'].errors?.['emailExists']) {
+          <small> Email already exists </small>
+        }
+      </div>
+
+      <div class="form-group">
+        <label> Password </label>
+
+        <input type="password" formControlName="password" />
+        @if (controls['password'].touched && controls['password'].errors?.['required']) {
+          <small> Password Required </small>
+        }
+      </div>
+
+      <button type="submit" [disabled]="userForm.invalid || userForm.pending">Submit</button>
+    </form>
+  </div>
+</div>

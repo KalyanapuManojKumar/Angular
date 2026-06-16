@@ -1,0 +1,38 @@
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(15, 82, 186, 0.12);
+}
+
+.card h3 {
+  color: #0f52ba;
+  margin-bottom: 20px;
+}
+
+.user-box {
+  background: #eef5ff;
+  border-left: 4px solid #0f52ba;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.logs {
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.logs h4 {
+  color: #0f52ba;
+  margin-bottom: 15px;
+}
+
+.log-item {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 3px solid #2196f3;
+  font-size: 14px;
+}

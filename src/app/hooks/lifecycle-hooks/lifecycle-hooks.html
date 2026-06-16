@@ -1,0 +1,23 @@
+<div class="card">
+
+  <h3>Lifecycle Component</h3>
+
+  <div class="user-box">
+    Current Input:
+    <strong>{{ userName }}</strong>
+  </div>
+
+  <div class="logs">
+
+    <h4>Lifecycle Execution Logs</h4>
+
+    @for (log of logs; track $index) {
+        <div
+      class="log-item">
+      {{ log }}
+    </div>
+    }
+
+  </div>
+
+</div>

@@ -1,0 +1,19 @@
+<div class="page">
+  <h1>Angular Change Detection</h1>
+
+  <div class="actions">
+    <div class="actions">
+      <button (click)="increment()">Counter: {{ count }}</button>
+
+      <button (click)="mutateObject()">Mutate Object</button>
+
+      <button (click)="replaceObject()">Replace Object</button>
+    </div>
+  </div>
+
+  <div class="cards">
+    <app-child-default [user]="user"> </app-child-default>
+
+    <app-child-onpush [user]="user"> </app-child-onpush>
+  </div>
+</div>

@@ -1,0 +1,82 @@
+<div class="signals-page">
+  <div class="header">
+    <h1>Angular Signals Demo</h1>
+
+    <p>Modern Angular State Management</p>
+  </div>
+
+  <div class="grid">
+    <!-- Counter Card -->
+
+    <div class="card">
+      <h2>Signal Counter</h2>
+
+      <div class="counter">
+        {{ count() }}
+      </div>
+
+      <div class="actions">
+        <button (click)="increment()">Increment</button>
+
+        <button (click)="decrement()">Decrement</button>
+
+        <button (click)="reset()">Reset</button>
+      </div>
+    </div>
+
+    <!-- User Card -->
+
+    <div class="card">
+      <h2>User Signal</h2>
+
+      <p>
+        Name:
+        <strong>
+          {{ user().name }}
+        </strong>
+      </p>
+
+      <p>
+        Role:
+        <strong>
+          {{ user().role }}
+        </strong>
+      </p>
+
+      <input
+        type="text"
+        [value]="user().name"
+        (input)="updateName($event)"
+        placeholder="Update name"
+      />
+
+      <div class="actions">
+        <button (click)="changeUser()">Change Name</button>
+
+        <button (click)="updateRole()">Change Role</button>
+      </div>
+    </div>
+
+    <!-- Computed Card -->
+
+    <div class="card">
+      <h2>Computed Signal</h2>
+
+      <p>
+        {{ fullProfile() }}
+      </p>
+    </div>
+
+    <!-- Readonly Signal -->
+
+    <div class="card">
+      <h2>Readonly Signal</h2>
+
+      <div class="counter">
+        {{ readonlyCount() }}
+      </div>
+
+      <small> Cannot be modified directly </small>
+    </div>
+  </div>
+</div>

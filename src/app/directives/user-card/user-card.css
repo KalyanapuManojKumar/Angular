@@ -1,0 +1,12 @@
+.user-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(15, 82, 186, 0.12);
+  text-align: center;
+}
+
+.user-card h3 {
+  color: #0f52ba;
+  margin-bottom: 10px;
+}

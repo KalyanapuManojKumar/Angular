@@ -1,0 +1,37 @@
+.details-card {
+  max-width: 700px;
+
+  margin: 60px auto;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  background: white;
+
+  box-shadow: 0 10px 30px rgba(15, 82, 186, 0.12);
+}
+
+.details-card h1 {
+  color: #0f52ba;
+
+  margin-bottom: 25px;
+}
+
+.detail-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid #e2e8f0;
+}
+
+span {
+  color: #64748b;
+}
+
+strong {
+  color: #0f52ba;
+}
